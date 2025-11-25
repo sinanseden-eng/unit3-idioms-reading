@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reading & Literacy Idioms</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.1em;
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+
+        .idiom-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .idiom-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-left: 5px solid #667eea;
+        }
+
+        .idiom-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .icon {
+            font-size: 3em;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .idiom-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .meaning {
+            background: white;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+
+        .meaning strong {
+            color: #667eea;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .example {
+            background: #fff9e6;
+            padding: 12px;
+            border-radius: 8px;
+            border-left: 3px solid #ffd700;
+            font-style: italic;
+            font-size: 0.9em;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .connection {
+            background: #e8f5e9;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 0.85em;
+            line-height: 1.5;
+            color: #2e7d32;
+        }
+
+        .section-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 10px;
+            margin: 40px 0 25px 0;
+            font-size: 1.5em;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .subtheme-tag {
+            display: inline-block;
+            background: #764ba2;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            .idiom-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Reading & Literacy Idioms</h1>
+        <p class="subtitle">Master these expressions to enhance your English communication skills</p>
+
+        <div class="section-header">📖 Core Reading Idioms</div>
+
+        <div class="idiom-grid">
+            <div class="idiom-card">
+                <div class="icon">🔍</div>
+                <div class="idiom-title">Read Between the Lines</div>
+                <div class="meaning">
+                    <strong>Meaning:</strong>
+                    To understand the real or hidden meaning behind what someone says or writes.
+                </div>
+                <div class="example">
+                    "She said she was fine with the decision, but reading between the lines, I could tell she was actually upset."
+                </div>
+                <div class="connection">
+                    📌 Connects to interpreting visual clues in graphic novels and understanding underlying arguments in persuasive essays.
+                </div>
+            </div>
+
+            <div class="idiom-card">
+                <div class="icon">📕</div>
+                <div class="idiom-title">Don't Judge a Book by Its Cover</div>
+                <div class="meaning">
+                    <strong>Meaning:</strong>
+                    Don't form an opinion about someone or something based solely on its outward appearance.
+                </div>
+                <div class="example">
+                    "The restaurant looked a bit old, but we didn't judge a book by its cover and went inside—the food was amazing!"
+                </div>
+                <div class="connection">
+                    📌 Classic book-related idiom connecting to TOK themes of bias and perspective, questioning initial assumptions.
+                </div>
+            </div>
+
+            <div class="idiom-card">
+                <div class="icon">📄</div>
+                <div class="idiom-title">To Be on the Same Page</div>
+                <div class="meaning">
+                    <strong>Meaning:</strong>
+                    To be in agreement or have the same understanding of a situation.
+                </div>
+                <div class="example">
+                    "Before we present our project, let's have a quick meeting to make sure we're all on the same page."
+                </div>
+                <div class="connection">
+                    📌 Uses reading metaphor to describe shared understanding—the goal of group discussions and collaborative activities.
+                </div>
+            </div>
+
+            <div class="idiom-card">
+                <div class="icon">📚</div>
+                <div class="idiom-title">To Hit the Books</div>
+                <div class="meaning">
+                    <strong>Meaning:</strong>
+                    To begin studying very hard.
+                </div>
+                <div class="example">
+                    "I have a big exam on Friday, so I need to go home and hit the books tonight."
+                </div>
+                <div class="connection">
+                    📌 Highlights a primary reason we read: to gain knowledge and learn for academic purposes.
+                </div>
+            </div>
+
+            <div class="idiom-card">
+                <div class="icon">🖼️</div>
+                <div class="idiom-title">A Picture Is Worth a Thousand Words</div>
+                <div class="meaning">
+                    <strong>Meaning:</strong>
+                    A visual image can convey complex ideas and emotions more effectively than a long description.
+                </div>
+                <div class="example">
+                    "He tried to describe the sunset, but when he showed me the photo, I understood its beauty. A picture is worth a thousand words."
+                </div>
+                <div class="connection">
+                    📌 Core idea behind lessons on graphic novels and infographics, which tell stories and present data visually.
+                </div>
+            </div>
+
+            <div class="idiom-card">
+                <div class="icon">📖</div>
+                <div class="idiom-title">To Be an Open Book</div>
+                <div class="meaning">
+                    <strong>Meaning:</strong>
+                    Describes a person who is very easy to understand and does not hide their thoughts or emotions.
+                </div>
+                <div class="example">
+                    "You can always tell what Maria is thinking; she's a complete open book."
+                </div>
+                <div class="connection">
+                    📌 Reading stories helps us understand different people and perspectives, developing empathy needed to "read" others.
+                </div>
+            </div>
+
+            <div class="idiom-card">
+                <div class="icon">📝</div>
+                <div class="idiom-title">The Long and Short of It</div>
+                <div class="meaning">
+                    <strong>Meaning:</strong>
+                    The summary or the most important point of a long story or explanation.
+                </div>
+                <div class="example">
+                    "I don't have time for the whole story, just give me the long and short of it."
+                </div>
+                <div class="connection">
+                    📌 Relates to identifying main ideas in texts and summarizing information—a key reading comprehension skill.
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header">💬 Everyday Expressions</div>
+
+        <div class="idiom-grid">
+            <div class="idiom-card">
+                <div class="icon">👟</div>
+                <div class="subtheme-tag">Empathy & Perspective</div>
+                <div class="idiom-title">To Put Yourself in Someone Else's Shoes</div>
+                <div class="meaning">
+                    <strong>Meaning:</strong>
+                    To imagine what it is like to be in another person's situation.
+                </div>
+                <div class="example">
+                    "Before you get angry, try to put yourself in her shoes; she's had a very difficult week."
+                </div>
+            </div>
+
+            <div class="idiom-card">
+                <div class="icon">❤️</div>
+                <div class="subtheme-tag">Memory & Knowledge</div>
+                <div class="idiom-title">To Learn Something by Heart</div>
+                <div class="meaning">
+                    <strong>Meaning:</strong>
+                    To memorize something so well that you can say or write it without thinking.
+                </div>
+                <div class="example">
+                    "For the play, I had to learn all my lines by heart."
+                </div>
+            </div>
+
+            <div class="idiom-card">
+                <div class="icon">📸</div>
+                <div class="subtheme-tag">Visual Communication</div>
+                <div class="idiom-title">To Get the Picture</div>
+                <div class="meaning">
+                    <strong>Meaning:</strong>
+                    To understand the main facts of a situation.
+                </div>
+                <div class="example">
+                    "He explained the problem for a few minutes, and I finally got the picture."
+                </div>
+            </div>
+
+            <div class="idiom-card">
+                <div class="icon">🍃</div>
+                <div class="subtheme-tag">Changing Habits</div>
+                <div class="idiom-title">To Turn Over a New Leaf</div>
+                <div class="meaning">
+                    <strong>Meaning:</strong>
+                    To start behaving in a better way; to make a fresh start.
+                </div>
+                <div class="example">
+                    "After years of not reading, he decided to turn over a new leaf and now he finishes a book every month."
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
