@@ -1,324 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reading & Literacy Idioms</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            padding: 20px;
-            min-height: 100vh;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            background: white;
-            border-radius: 20px;
-            padding: 40px;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-        }
-
-        h1 {
-            text-align: center;
-            color: #667eea;
-            font-size: 2.5em;
-            margin-bottom: 10px;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-
-        .subtitle {
-            text-align: center;
-            color: #666;
-            font-size: 1.1em;
-            margin-bottom: 40px;
-            font-style: italic;
-        }
-
-        .idiom-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 25px;
-            margin-bottom: 30px;
-        }
-
-        .idiom-card {
-            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
-            border-radius: 15px;
-            padding: 25px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            transition: transform 0.3s, box-shadow 0.3s;
-            border-left: 5px solid #667eea;
-        }
-
-        .idiom-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-        }
-
-        .icon {
-            font-size: 3em;
-            text-align: center;
-            margin-bottom: 15px;
-        }
-
-        .idiom-title {
-            font-size: 1.3em;
-            font-weight: bold;
-            color: #333;
-            margin-bottom: 15px;
-            text-align: center;
-        }
-
-        .meaning {
-            background: white;
-            padding: 12px;
-            border-radius: 8px;
-            margin-bottom: 12px;
-            font-size: 0.95em;
-            line-height: 1.6;
-        }
-
-        .meaning strong {
-            color: #667eea;
-            display: block;
-            margin-bottom: 5px;
-        }
-
-        .example {
-            background: #fff9e6;
-            padding: 12px;
-            border-radius: 8px;
-            border-left: 3px solid #ffd700;
-            font-style: italic;
-            font-size: 0.9em;
-            line-height: 1.5;
-            margin-bottom: 12px;
-        }
-
-        .connection {
-            background: #e8f5e9;
-            padding: 10px;
-            border-radius: 8px;
-            font-size: 0.85em;
-            line-height: 1.5;
-            color: #2e7d32;
-        }
-
-        .section-header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 15px 25px;
-            border-radius: 10px;
-            margin: 40px 0 25px 0;
-            font-size: 1.5em;
-            text-align: center;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-        }
-
-        .subtheme-tag {
-            display: inline-block;
-            background: #764ba2;
-            color: white;
-            padding: 5px 12px;
-            border-radius: 20px;
-            font-size: 0.8em;
-            margin-bottom: 10px;
-        }
-
-        @media (max-width: 768px) {
-            .container {
-                padding: 20px;
-            }
-            
-            h1 {
-                font-size: 1.8em;
-            }
-            
-            .idiom-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover reading and everyday idioms through photo clues. Guess first, then reveal the expression together.">
+<title>Reading &amp; Literacy Idioms · Look, Guess, Reveal</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
 </head>
 <body>
-    <div class="container">
-        <h1>📚 Reading & Literacy Idioms</h1>
-        <p class="subtitle">Master these expressions to enhance your English communication skills</p>
-
-        <div class="section-header">📖 Core Reading Idioms</div>
-
-        <div class="idiom-grid">
-            <div class="idiom-card">
-                <div class="icon">🔍</div>
-                <div class="idiom-title">Read Between the Lines</div>
-                <div class="meaning">
-                    <strong>Meaning:</strong>
-                    To understand the real or hidden meaning behind what someone says or writes.
-                </div>
-                <div class="example">
-                    "She said she was fine with the decision, but reading between the lines, I could tell she was actually upset."
-                </div>
-                <div class="connection">
-                    📌 Connects to interpreting visual clues in graphic novels and understanding underlying arguments in persuasive essays.
-                </div>
-            </div>
-
-            <div class="idiom-card">
-                <div class="icon">📕</div>
-                <div class="idiom-title">Don't Judge a Book by Its Cover</div>
-                <div class="meaning">
-                    <strong>Meaning:</strong>
-                    Don't form an opinion about someone or something based solely on its outward appearance.
-                </div>
-                <div class="example">
-                    "The restaurant looked a bit old, but we didn't judge a book by its cover and went inside—the food was amazing!"
-                </div>
-                <div class="connection">
-                    📌 Classic book-related idiom connecting to TOK themes of bias and perspective, questioning initial assumptions.
-                </div>
-            </div>
-
-            <div class="idiom-card">
-                <div class="icon">📄</div>
-                <div class="idiom-title">To Be on the Same Page</div>
-                <div class="meaning">
-                    <strong>Meaning:</strong>
-                    To be in agreement or have the same understanding of a situation.
-                </div>
-                <div class="example">
-                    "Before we present our project, let's have a quick meeting to make sure we're all on the same page."
-                </div>
-                <div class="connection">
-                    📌 Uses reading metaphor to describe shared understanding—the goal of group discussions and collaborative activities.
-                </div>
-            </div>
-
-            <div class="idiom-card">
-                <div class="icon">📚</div>
-                <div class="idiom-title">To Hit the Books</div>
-                <div class="meaning">
-                    <strong>Meaning:</strong>
-                    To begin studying very hard.
-                </div>
-                <div class="example">
-                    "I have a big exam on Friday, so I need to go home and hit the books tonight."
-                </div>
-                <div class="connection">
-                    📌 Highlights a primary reason we read: to gain knowledge and learn for academic purposes.
-                </div>
-            </div>
-
-            <div class="idiom-card">
-                <div class="icon">🖼️</div>
-                <div class="idiom-title">A Picture Is Worth a Thousand Words</div>
-                <div class="meaning">
-                    <strong>Meaning:</strong>
-                    A visual image can convey complex ideas and emotions more effectively than a long description.
-                </div>
-                <div class="example">
-                    "He tried to describe the sunset, but when he showed me the photo, I understood its beauty. A picture is worth a thousand words."
-                </div>
-                <div class="connection">
-                    📌 Core idea behind lessons on graphic novels and infographics, which tell stories and present data visually.
-                </div>
-            </div>
-
-            <div class="idiom-card">
-                <div class="icon">📖</div>
-                <div class="idiom-title">To Be an Open Book</div>
-                <div class="meaning">
-                    <strong>Meaning:</strong>
-                    Describes a person who is very easy to understand and does not hide their thoughts or emotions.
-                </div>
-                <div class="example">
-                    "You can always tell what Maria is thinking; she's a complete open book."
-                </div>
-                <div class="connection">
-                    📌 Reading stories helps us understand different people and perspectives, developing empathy needed to "read" others.
-                </div>
-            </div>
-
-            <div class="idiom-card">
-                <div class="icon">📝</div>
-                <div class="idiom-title">The Long and Short of It</div>
-                <div class="meaning">
-                    <strong>Meaning:</strong>
-                    The summary or the most important point of a long story or explanation.
-                </div>
-                <div class="example">
-                    "I don't have time for the whole story, just give me the long and short of it."
-                </div>
-                <div class="connection">
-                    📌 Relates to identifying main ideas in texts and summarizing information—a key reading comprehension skill.
-                </div>
-            </div>
-        </div>
-
-        <div class="section-header">💬 Everyday Expressions</div>
-
-        <div class="idiom-grid">
-            <div class="idiom-card">
-                <div class="icon">👟</div>
-                <div class="subtheme-tag">Empathy & Perspective</div>
-                <div class="idiom-title">To Put Yourself in Someone Else's Shoes</div>
-                <div class="meaning">
-                    <strong>Meaning:</strong>
-                    To imagine what it is like to be in another person's situation.
-                </div>
-                <div class="example">
-                    "Before you get angry, try to put yourself in her shoes; she's had a very difficult week."
-                </div>
-            </div>
-
-            <div class="idiom-card">
-                <div class="icon">❤️</div>
-                <div class="subtheme-tag">Memory & Knowledge</div>
-                <div class="idiom-title">To Learn Something by Heart</div>
-                <div class="meaning">
-                    <strong>Meaning:</strong>
-                    To memorize something so well that you can say or write it without thinking.
-                </div>
-                <div class="example">
-                    "For the play, I had to learn all my lines by heart."
-                </div>
-            </div>
-
-            <div class="idiom-card">
-                <div class="icon">📸</div>
-                <div class="subtheme-tag">Visual Communication</div>
-                <div class="idiom-title">To Get the Picture</div>
-                <div class="meaning">
-                    <strong>Meaning:</strong>
-                    To understand the main facts of a situation.
-                </div>
-                <div class="example">
-                    "He explained the problem for a few minutes, and I finally got the picture."
-                </div>
-            </div>
-
-            <div class="idiom-card">
-                <div class="icon">🍃</div>
-                <div class="subtheme-tag">Changing Habits</div>
-                <div class="idiom-title">To Turn Over a New Leaf</div>
-                <div class="meaning">
-                    <strong>Meaning:</strong>
-                    To start behaving in a better way; to make a fresh start.
-                </div>
-                <div class="example">
-                    "After years of not reading, he decided to turn over a new leaf and now he finishes a book every month."
-                </div>
-            </div>
-        </div>
-    </div>
-</body>
-</html>
+<main class="container">
+<header class="hero"><p class="eyebrow">DISCOVER FUTURES 4 · UNIT 3</p><h1>Reading &amp; Literacy Idioms</h1><p class="subtitle">Look closely. Make a guess. Find the expression.</p><p class="instructions">Describe the photo with a partner. Suggest an idiom and explain your clue. Your teacher will reveal the answer when you are ready.</p><div class="steps" aria-label="Activity steps"><span><b>1</b> Notice</span><span><b>2</b> Guess</span><span><b>3</b> Explain</span></div></header>
+<div class="teacher-bar"><p><strong>Teacher controls</strong><span id="reveal-count" role="status" aria-live="polite">0 of 11 revealed</span></p><button id="hide-all" type="button">↺ Hide all answers</button></div>
+<section aria-labelledby="core-title"><div class="section-heading"><h2 id="core-title">Core reading idioms</h2><span>01 — 07</span></div><div class="idiom-grid">
+<article class="idiom-card" aria-labelledby="card-01">
+    <div class="card-top"><h3 id="card-01">Mystery 01</h3><span class="card-state" aria-hidden="true">Take a guess</span></div>
+    <button class="photo-button" type="button" data-photo="01" aria-label="Enlarge photo 01"><img src="assets/scene-01.jpg" alt="A student with a strained smile and folded arms sits beside a concerned friend." width="1200" height="800" loading="eager" decoding="async"><span class="enlarge">⤢ Enlarge photo</span></button>
+    <div class="card-body"><p class="question">What do her face and body suggest about how she really feels?</p>
+    <details class="solution" id="solution-01"><summary><span class="show-label">Teacher: reveal idiom</span><span class="hide-label">Teacher: hide answer</span><span class="chevron" aria-hidden="true">＋</span></summary>
+      <div class="answer"><h4 class="idiom-title">Read Between the Lines</h4>
+      <div class="meaning"><strong>Meaning</strong><p>To understand the real or hidden meaning behind what someone says or writes.</p></div>
+      <div class="example"><strong>In context</strong><p>&quot;She said she was fine with the decision, but reading between the lines, I could tell she was actually upset.&quot;</p></div><div class="connection"><strong>Reading connection</strong><p>Connects to interpreting visual clues in graphic novels and understanding underlying arguments in persuasive essays.</p></div></div>
+    </details></div>
+  </article>
+<article class="idiom-card" aria-labelledby="card-02">
+    <div class="card-top"><h3 id="card-02">Mystery 02</h3><span class="card-state" aria-hidden="true">Take a guess</span></div>
+    <button class="photo-button" type="button" data-photo="02" aria-label="Enlarge photo 02"><img src="assets/scene-02.jpg" alt="A reader discovers beautiful illustrations inside a worn, plain-looking book." width="1200" height="800" loading="eager" decoding="async"><span class="enlarge">⤢ Enlarge photo</span></button>
+    <div class="card-body"><p class="question">Would you choose this book before looking inside? Why?</p>
+    <details class="solution" id="solution-02"><summary><span class="show-label">Teacher: reveal idiom</span><span class="hide-label">Teacher: hide answer</span><span class="chevron" aria-hidden="true">＋</span></summary>
+      <div class="answer"><h4 class="idiom-title">Don&#x27;t Judge a Book by Its Cover</h4>
+      <div class="meaning"><strong>Meaning</strong><p>Don&#x27;t form an opinion about someone or something based solely on its outward appearance.</p></div>
+      <div class="example"><strong>In context</strong><p>&quot;The restaurant looked a bit old, but we didn&#x27;t judge a book by its cover and went inside—the food was amazing!&quot;</p></div><div class="connection"><strong>Reading connection</strong><p>Classic book-related idiom connecting to TOK themes of bias and perspective, questioning initial assumptions.</p></div></div>
+    </details></div>
+  </article>
+<article class="idiom-card" aria-labelledby="card-03">
+    <div class="card-top"><h3 id="card-03">Mystery 03</h3><span class="card-state" aria-hidden="true">Take a guess</span></div>
+    <button class="photo-button" type="button" data-photo="03" aria-label="Enlarge photo 03"><img src="assets/scene-03.jpg" alt="Four students agree on a plan drawn on one notebook page." width="1200" height="800" loading="lazy" decoding="async"><span class="enlarge">⤢ Enlarge photo</span></button>
+    <div class="card-body"><p class="question">What do the students share besides a notebook?</p>
+    <details class="solution" id="solution-03"><summary><span class="show-label">Teacher: reveal idiom</span><span class="hide-label">Teacher: hide answer</span><span class="chevron" aria-hidden="true">＋</span></summary>
+      <div class="answer"><h4 class="idiom-title">To Be on the Same Page</h4>
+      <div class="meaning"><strong>Meaning</strong><p>To be in agreement or have the same understanding of a situation.</p></div>
+      <div class="example"><strong>In context</strong><p>&quot;Before we present our project, let&#x27;s have a quick meeting to make sure we&#x27;re all on the same page.&quot;</p></div><div class="connection"><strong>Reading connection</strong><p>Uses reading metaphor to describe shared understanding—the goal of group discussions and collaborative activities.</p></div></div>
+    </details></div>
+  </article>
+<article class="idiom-card" aria-labelledby="card-04">
+    <div class="card-top"><h3 id="card-04">Mystery 04</h3><span class="card-state" aria-hidden="true">Take a guess</span></div>
+    <button class="photo-button" type="button" data-photo="04" aria-label="Enlarge photo 04"><img src="assets/scene-04.jpg" alt="A student concentrates on textbooks at a desk, with a phone set aside." width="1200" height="800" loading="lazy" decoding="async"><span class="enlarge">⤢ Enlarge photo</span></button>
+    <div class="card-body"><p class="question">What has the student decided to spend the evening doing?</p>
+    <details class="solution" id="solution-04"><summary><span class="show-label">Teacher: reveal idiom</span><span class="hide-label">Teacher: hide answer</span><span class="chevron" aria-hidden="true">＋</span></summary>
+      <div class="answer"><h4 class="idiom-title">To Hit the Books</h4>
+      <div class="meaning"><strong>Meaning</strong><p>To begin studying very hard.</p></div>
+      <div class="example"><strong>In context</strong><p>&quot;I have a big exam on Friday, so I need to go home and hit the books tonight.&quot;</p></div><div class="connection"><strong>Reading connection</strong><p>Highlights a primary reason we read: to gain knowledge and learn for academic purposes.</p></div></div>
+    </details></div>
+  </article>
+<article class="idiom-card" aria-labelledby="card-05">
+    <div class="card-top"><h3 id="card-05">Mystery 05</h3><span class="card-state" aria-hidden="true">Take a guess</span></div>
+    <button class="photo-button" type="button" data-photo="05" aria-label="Enlarge photo 05"><img src="assets/scene-05.jpg" alt="A person is moved by a photograph of an emotional family reunion." width="1200" height="800" loading="lazy" decoding="async"><span class="enlarge">⤢ Enlarge photo</span></button>
+    <div class="card-body"><p class="question">How much of the story can you understand from this photograph?</p>
+    <details class="solution" id="solution-05"><summary><span class="show-label">Teacher: reveal idiom</span><span class="hide-label">Teacher: hide answer</span><span class="chevron" aria-hidden="true">＋</span></summary>
+      <div class="answer"><h4 class="idiom-title">A Picture Is Worth a Thousand Words</h4>
+      <div class="meaning"><strong>Meaning</strong><p>A visual image can convey complex ideas and emotions more effectively than a long description.</p></div>
+      <div class="example"><strong>In context</strong><p>&quot;He tried to describe the sunset, but when he showed me the photo, I understood its beauty. A picture is worth a thousand words.&quot;</p></div><div class="connection"><strong>Reading connection</strong><p>Core idea behind lessons on graphic novels and infographics, which tell stories and present data visually.</p></div></div>
+    </details></div>
+  </article>
+<article class="idiom-card" aria-labelledby="card-06">
+    <div class="card-top"><h3 id="card-06">Mystery 06</h3><span class="card-state" aria-hidden="true">Take a guess</span></div>
+    <button class="photo-button" type="button" data-photo="06" aria-label="Enlarge photo 06"><img src="assets/scene-06.jpg" alt="A student openly shows excitement while talking to friends." width="1200" height="800" loading="lazy" decoding="async"><span class="enlarge">⤢ Enlarge photo</span></button>
+    <div class="card-body"><p class="question">How difficult is it to know what she is feeling?</p>
+    <details class="solution" id="solution-06"><summary><span class="show-label">Teacher: reveal idiom</span><span class="hide-label">Teacher: hide answer</span><span class="chevron" aria-hidden="true">＋</span></summary>
+      <div class="answer"><h4 class="idiom-title">To Be an Open Book</h4>
+      <div class="meaning"><strong>Meaning</strong><p>Describes a person who is very easy to understand and does not hide their thoughts or emotions.</p></div>
+      <div class="example"><strong>In context</strong><p>&quot;You can always tell what Maria is thinking; she&#x27;s a complete open book.&quot;</p></div><div class="connection"><strong>Reading connection</strong><p>Reading stories helps us understand different people and perspectives, developing empathy needed to &quot;read&quot; others.</p></div></div>
+    </details></div>
+  </article>
+<article class="idiom-card" aria-labelledby="card-07">
+    <div class="card-top"><h3 id="card-07">Mystery 07</h3><span class="card-state" aria-hidden="true">Take a guess</span></div>
+    <button class="photo-button" type="button" data-photo="07" aria-label="Enlarge photo 07"><img src="assets/scene-07.jpg" alt="A thick pile of notes is reduced to one small card with three brief points." width="1200" height="800" loading="lazy" decoding="async"><span class="enlarge">⤢ Enlarge photo</span></button>
+    <div class="card-body"><p class="question">What has happened to all the information in the long report?</p>
+    <details class="solution" id="solution-07"><summary><span class="show-label">Teacher: reveal idiom</span><span class="hide-label">Teacher: hide answer</span><span class="chevron" aria-hidden="true">＋</span></summary>
+      <div class="answer"><h4 class="idiom-title">The Long and Short of It</h4>
+      <div class="meaning"><strong>Meaning</strong><p>The summary or the most important point of a long story or explanation.</p></div>
+      <div class="example"><strong>In context</strong><p>&quot;I don&#x27;t have time for the whole story, just give me the long and short of it.&quot;</p></div><div class="connection"><strong>Reading connection</strong><p>Relates to identifying main ideas in texts and summarizing information—a key reading comprehension skill.</p></div></div>
+    </details></div>
+  </article></div></section><section aria-labelledby="everyday-title"><div class="section-heading"><h2 id="everyday-title">Everyday expressions</h2><span>08 — 11</span></div><div class="idiom-grid"><article class="idiom-card" aria-labelledby="card-08">
+    <div class="card-top"><h3 id="card-08">Mystery 08</h3><span class="card-state" aria-hidden="true">Take a guess</span></div>
+    <button class="photo-button" type="button" data-photo="08" aria-label="Enlarge photo 08"><img src="assets/scene-08.jpg" alt="A classmate listens to a student using crutches and helps carry the bag." width="1200" height="800" loading="lazy" decoding="async"><span class="enlarge">⤢ Enlarge photo</span></button>
+    <div class="card-body"><p class="question">How could you understand what the other student is experiencing?</p>
+    <details class="solution" id="solution-08"><summary><span class="show-label">Teacher: reveal idiom</span><span class="hide-label">Teacher: hide answer</span><span class="chevron" aria-hidden="true">＋</span></summary>
+      <div class="answer"><p class="subtheme-tag">Empathy &amp; Perspective</p><h4 class="idiom-title">To Put Yourself in Someone Else&#x27;s Shoes</h4>
+      <div class="meaning"><strong>Meaning</strong><p>To imagine what it is like to be in another person&#x27;s situation.</p></div>
+      <div class="example"><strong>In context</strong><p>&quot;Before you get angry, try to put yourself in her shoes; she&#x27;s had a very difficult week.&quot;</p></div></div>
+    </details></div>
+  </article>
+<article class="idiom-card" aria-labelledby="card-09">
+    <div class="card-top"><h3 id="card-09">Mystery 09</h3><span class="card-state" aria-hidden="true">Take a guess</span></div>
+    <button class="photo-button" type="button" data-photo="09" aria-label="Enlarge photo 09"><img src="assets/scene-09.jpg" alt="A student performs on stage without notes while a friend checks the script." width="1200" height="800" loading="lazy" decoding="async"><span class="enlarge">⤢ Enlarge photo</span></button>
+    <div class="card-body"><p class="question">How can the actor speak confidently without looking at the script?</p>
+    <details class="solution" id="solution-09"><summary><span class="show-label">Teacher: reveal idiom</span><span class="hide-label">Teacher: hide answer</span><span class="chevron" aria-hidden="true">＋</span></summary>
+      <div class="answer"><p class="subtheme-tag">Memory &amp; Knowledge</p><h4 class="idiom-title">To Learn Something by Heart</h4>
+      <div class="meaning"><strong>Meaning</strong><p>To memorize something so well that you can say or write it without thinking.</p></div>
+      <div class="example"><strong>In context</strong><p>&quot;For the play, I had to learn all my lines by heart.&quot;</p></div></div>
+    </details></div>
+  </article>
+<article class="idiom-card" aria-labelledby="card-10">
+    <div class="card-top"><h3 id="card-10">Mystery 10</h3><span class="card-state" aria-hidden="true">Take a guess</span></div>
+    <button class="photo-button" type="button" data-photo="10" aria-label="Enlarge photo 10"><img src="assets/scene-10.jpg" alt="A student suddenly understands a diagram explained by a classmate." width="1200" height="800" loading="lazy" decoding="async"><span class="enlarge">⤢ Enlarge photo</span></button>
+    <div class="card-body"><p class="question">What has changed in the listener’s understanding?</p>
+    <details class="solution" id="solution-10"><summary><span class="show-label">Teacher: reveal idiom</span><span class="hide-label">Teacher: hide answer</span><span class="chevron" aria-hidden="true">＋</span></summary>
+      <div class="answer"><p class="subtheme-tag">Visual Communication</p><h4 class="idiom-title">To Get the Picture</h4>
+      <div class="meaning"><strong>Meaning</strong><p>To understand the main facts of a situation.</p></div>
+      <div class="example"><strong>In context</strong><p>&quot;He explained the problem for a few minutes, and I finally got the picture.&quot;</p></div></div>
+    </details></div>
+  </article>
+<article class="idiom-card" aria-labelledby="card-11">
+    <div class="card-top"><h3 id="card-11">Mystery 11</h3><span class="card-state" aria-hidden="true">Take a guess</span></div>
+    <button class="photo-button" type="button" data-photo="11" aria-label="Enlarge photo 11"><img src="assets/scene-11.jpg" alt="The same student changes from distracted gaming at a messy desk to focused study." width="1200" height="800" loading="lazy" decoding="async"><span class="enlarge">⤢ Enlarge photo</span></button>
+    <div class="card-body"><p class="question">What decision connects the two scenes?</p>
+    <details class="solution" id="solution-11"><summary><span class="show-label">Teacher: reveal idiom</span><span class="hide-label">Teacher: hide answer</span><span class="chevron" aria-hidden="true">＋</span></summary>
+      <div class="answer"><p class="subtheme-tag">Changing Habits</p><h4 class="idiom-title">To Turn Over a New Leaf</h4>
+      <div class="meaning"><strong>Meaning</strong><p>To start behaving in a better way; to make a fresh start.</p></div>
+      <div class="example"><strong>In context</strong><p>&quot;After years of not reading, he decided to turn over a new leaf and now he finishes a book every month.&quot;</p></div></div>
+    </details></div>
+  </article></div></section><footer>11 photo clues · One expression at a time<span>AI-created photos for classroom discussion.</span></footer>
+</main>
+<dialog id="photo-dialog" aria-labelledby="photo-heading"><div class="dialog-toolbar"><h2 id="photo-heading">Photo clue</h2><button id="close-photo" type="button" aria-label="Close enlarged photo">Close ×</button></div><img id="large-photo" alt=""><p id="large-question"></p></dialog>
+</body></html>
